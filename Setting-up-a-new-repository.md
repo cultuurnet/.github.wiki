@@ -1,5 +1,3 @@
-# Setting up a new repository
-
 ## 1. Initial settings
 
 Go to the form to [create a new repository in our organization](https://github.com/organizations/cultuurnet/repositories/new) and fill out the basic information of your repository. 
