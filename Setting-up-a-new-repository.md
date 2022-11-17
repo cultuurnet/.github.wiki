@@ -24,7 +24,7 @@ Since most repositories use GitHub Actions to run their CI checks and sometimes 
 
 So it is advised to only make your repository private if it is strictly necessary. Common reasons to make a repository private are:
 
-* The repository contains code and/or data that we do not own but have licensed from another party, and we are not free to share it publically.
+* The repository contains code and/or data that we do not own but have licensed from another party, and we are not free to share it publicly.
 * The repository contains secrets like credentials. Note that you can store secrets as [GitHub Secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets) though, so this is only valid in some very specific use cases.
 
 On the other hand, there are some common mistakes why a repository should be private:
