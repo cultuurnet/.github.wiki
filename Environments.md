@@ -15,4 +15,19 @@ Typically, this functionality is developed in separate "feature branches" that i
 
 Application data can be added via a scripted process or can be entered by the developer themselves.
 
+### Acceptance - for internal developers
+The first step in deployment is the acceptance environment. Here, all necessary steps are taken to make the application available in this environment. Typically, the code from the main branch is used for this purpose. Deviations from this can be made by mutual agreement (e.g., when integration with external systems is necessary, preventing functional testing in isolation).
 
+The application data in this environment is added via a scripted process and is regularly refreshed. Adding additional data is possible. If this data is needed to test features, it must also be included in the script responsible for the refresh to ensure that the necessary data remains available even after a refresh.
+
+After deployment, a series of automated tests (e.g., verifying the correct functioning of new features, monitoring for regressions) are carried out in this environment. Subsequently, publiq uses this environment to conduct functional testing on the limited dataset.
+
+### Testing - for external developers
+After the tests in the acceptance environment have been validated, the application is deployed to the testing environment, possibly after merging into the main branch. In this environment, the new functionality becomes available to external integrators and partners.
+
+The application data in this environment is an anonymized copy of the production data. This allows for not only pure functional testing but also relevant performance testing, bulk actions, and more. Additional data can, of course, be added as well. Since part of the data is time-dependent (events), this dataset is periodically refreshed. During this process, the data added through the test application is overwritten by the copy of the production data.
+
+### Production - for end users
+The production environment is the environment where all end users operate. When new features are released to the products, this is also the final destination for all deployments.
+
+On all other environments, tests are conducted to increase confidence in the application, where this does not occur in the production environment. A production deployment is initiated after the planned tests on the testing environment are successful.
