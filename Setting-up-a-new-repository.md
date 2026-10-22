@@ -19,8 +19,7 @@ Select the `cultuurnet/.template` template. Do not check "include all branches".
 
 Most of our repositories are public and open-source.
 
-You are free to decide whether your repository should be public or private, but note that we only have [a limited number of GitHub Actions Minutes per month for all of our private repositories combined](https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions).
-Since most repositories use GitHub Actions to run their CI checks and sometimes even to build the applications, these usually run out quite fast when we have too many private repositories.
+You are free to decide whether your repository should be public or private, but note that it is a lot easier to work with external people if the repository is public 
 
 So it is advised to only make your repository private if it is strictly necessary. Common reasons to make a repository private are:
 
